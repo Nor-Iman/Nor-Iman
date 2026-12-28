@@ -17,7 +17,7 @@
 <b>Gender:</b> she/her/Female
 </li>
 <li>
-<b>Hobbys:</b> Anime/Manga/Games/Cosplay <img height="45" src="https://www.gifsanimados.org/data/media/942/anime-imagen-animada-0226.gif"/>  & universal literature & sports & cute things -///-
+<b>Hobbys:</b> Anime/Manga/Games <img height="45" src="https://www.gifsanimados.org/data/media/942/anime-imagen-animada-0226.gif"/>  & universal literature & sports & cute things -///-
 </li>
 </div>
 
